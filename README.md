@@ -3,7 +3,7 @@ Motion planning with precedence specifications via augmented **graphs of convex 
 
 ## 📦 Installation
 ```
-git clone 
+git clone https://github.com/Anonymous-lab-repos/augmented-gcs-repos.git
 cd augmented-gcs-anonymous
 pip install -r requirements.txt
 ```
